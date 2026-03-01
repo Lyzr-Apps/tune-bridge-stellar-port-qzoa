@@ -1,0 +1,14 @@
+{
+  "agent_id": "69a3ba9c615c2690e736d14b",
+  "agent_name": "Content Moderation Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "approved": "boolean",
+    "explicit_content": "boolean",
+    "flags": ["string"],
+    "compliance_notes": "string",
+    "recommendation": "string"
+  }
+}

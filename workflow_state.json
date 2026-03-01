@@ -1,0 +1,48 @@
+{
+  "agents": [
+    {
+      "agent_id": "69a3ba9c46437b1e52ccc659",
+      "name": "Music Metadata Agent",
+      "node_id": "music_metadata_agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "has_tools": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "has_knowledge_base": false
+    },
+    {
+      "agent_id": "69a3ba9c615c2690e736d14b",
+      "name": "Content Moderation Agent",
+      "node_id": "content_moderation_agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "has_tools": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "has_knowledge_base": false
+    },
+    {
+      "agent_id": "69a3ba9d26c363d650771ac9",
+      "name": "Analytics Insights Agent",
+      "node_id": "analytics_insights_agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "has_tools": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false,
+      "has_knowledge_base": false
+    }
+  ],
+  "workflow_pattern": "independent",
+  "total_agents": 3
+}

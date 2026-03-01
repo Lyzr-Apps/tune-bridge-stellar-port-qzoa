@@ -1,0 +1,32 @@
+{
+  "agent_name": "Analytics Insights Agent",
+  "agent_id": "69a3ba9d26c363d650771ac9",
+  "description": "Analyzes streaming numbers, revenue data, and listener demographics passed from the dashboard, generating narrative summaries with actionable recommendations for artists",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "top_trends": [
+      "string"
+    ],
+    "revenue_analysis": "string",
+    "audience_insights": "string",
+    "recommendations": [
+      "string"
+    ],
+    "growth_score": "string"
+  },
+  "example_response": {
+    "summary": "sample string",
+    "top_trends": [
+      "sample string"
+    ],
+    "revenue_analysis": "sample string",
+    "audience_insights": "sample string",
+    "recommendations": [
+      "sample string"
+    ],
+    "growth_score": "sample string"
+  }
+}

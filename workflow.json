@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "music_metadata_agent",
+      "type": "Agent",
+      "label": "Music Metadata Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "content_moderation_agent",
+      "type": "Agent",
+      "label": "Content Moderation Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "analytics_insights_agent",
+      "type": "Agent",
+      "label": "Analytics Insights Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "music_metadata_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "content_moderation_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "analytics_insights_agent"
+    }
+  ]
+}

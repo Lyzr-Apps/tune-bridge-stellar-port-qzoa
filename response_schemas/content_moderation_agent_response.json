@@ -1,0 +1,26 @@
+{
+  "agent_name": "Content Moderation Agent",
+  "agent_id": "69a3ba9c615c2690e736d14b",
+  "description": "Reviews uploaded content metadata and artwork descriptions for policy compliance, flags explicit content, and ensures community guidelines adherence before publishing",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "approved": "boolean",
+    "explicit_content": "boolean",
+    "flags": [
+      "string"
+    ],
+    "compliance_notes": "string",
+    "recommendation": "string"
+  },
+  "example_response": {
+    "approved": false,
+    "explicit_content": false,
+    "flags": [
+      "sample string"
+    ],
+    "compliance_notes": "sample string",
+    "recommendation": "sample string"
+  }
+}

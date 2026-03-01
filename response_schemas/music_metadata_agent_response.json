@@ -1,0 +1,36 @@
+{
+  "agent_name": "Music Metadata Agent",
+  "agent_id": "69a3ba9c46437b1e52ccc659",
+  "description": "Generates professional release descriptions, genre tags, mood tags, and SEO-optimized metadata based on artist-provided title, genre, and notes for singles, albums, and EPs",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "description": "string",
+    "genre_tags": [
+      "string"
+    ],
+    "mood_tags": [
+      "string"
+    ],
+    "seo_keywords": [
+      "string"
+    ],
+    "target_audience": "string",
+    "release_summary": "string"
+  },
+  "example_response": {
+    "description": "sample string",
+    "genre_tags": [
+      "sample string"
+    ],
+    "mood_tags": [
+      "sample string"
+    ],
+    "seo_keywords": [
+      "sample string"
+    ],
+    "target_audience": "sample string",
+    "release_summary": "sample string"
+  }
+}
